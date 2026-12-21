@@ -61,3 +61,7 @@ length target; nothing load-bearing is cut to hit a number.
   silently fixed here.
 - Labeled on its face: a condensed rendering of bible3's
   treatment, not scripture, not a translation.
+
+## Queue ruling (Dec 21, 2026)
+
+**Queue ruling (Robert, Dec 21, 2026 ~07:10 EST): "After the retelling completes — lane's suggestion"** — this edition's PRODUCTION slots after the Modernized Retelling completes; it does not interleave into the current queue. The Genesis calibration stands as built. Current queue: Quran head-of-queue with the retelling interleaved, then short canons → bible4 → bible5 → bible2.5 → mid shelf → Homer → giants, with the condensed editions following the retelling's completion.
